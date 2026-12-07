@@ -1,0 +1,29 @@
+{
+  "slug": "bling-fiscal-audit-ncm-guard",
+  "name": "Bling Fiscal Audit & NCM Guard",
+  "platform": "bling",
+  "niche": "Bling Central de Extensões • Auditoria Fiscal Preventiva NF-e",
+  "pitch_summary": "Audita preventivamente NCM, CEST, CFOP e alíquotas de ICMS/ST em pedidos do Bling antes da emissão da NF-e, bloqueando divergências tributárias e evitando multas da SEFAZ.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "audit_ncm_cest_rules",
+    "validate_cfop_state_matrix",
+    "block_fiscal_divergent_order"
+  ],
+  "sample_payload": {
+    "pedido_id": 84920194,
+    "ncm_codigo": "3923.21.90",
+    "cest_codigo": "21.054.00",
+    "uf_origem": "SP",
+    "uf_destino": "RJ",
+    "regime_tributario": "simples_nacional",
+    "validar_st": true
+  },
+  "scopes": [
+    "pedidos:read",
+    "pedidos:write",
+    "produtos:read",
+    "notasfiscais:write"
+  ],
+  "payment_url": "https://buy.stripe.com/7sYdRb3ZT7Ca4y01ZN9N50V"
+}
